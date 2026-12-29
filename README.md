@@ -1,10 +1,10 @@
-Hi, I'm kael vantes👋
+# Hi!!👋, I'm [Mohamed Cabdi](https://kaelvantes.vercel.app/)
 
 Software Developer | Full-Stack Web Developer | Tech Enthusiast
 
 I'm a Somali developer passionate about technology, software engineering, and building digital experiences that solve real-world problems.
 
-I enjoy turning ideas into functional applications, exploring new technologies, and continuously improving my development skills. My goal is to grow as a software engineer and contribute to meaningful projects that make a difference.
+I enjoy turning ideas into functional applications, exploring new technologies, and continuously improving my development skills.
 
 ---
 
@@ -13,7 +13,7 @@ I enjoy turning ideas into functional applications, exploring new technologies, 
 - 🇸🇴 Based in Somalia.
 - 💻 Focused on Full-Stack Web Development.
 - 🌱 Continuously learning and exploring new technologies.
-- 🧠 Interested in Software Engineering, AI.
+- 🧠 Interested in Software Engineering, AI, Cybersecurity, and App Development.
 - 🎯 Working toward becoming a skilled software engineer.
 - 🤝 Open to learning, collaboration, and development opportunities.
 
@@ -21,26 +21,11 @@ I enjoy turning ideas into functional applications, exploring new technologies, 
 
 🛠️ Technologies & Tools
 
-Frontend
+Frontend: HTML5, CSS3, JavaScript, React.js, Next.js, Tailwind CSS.
 
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-- Next.js
-- Tailwind CSS
+Backend: Node.js, REST APIs.
 
-Backend
-
-- Node.js
-- REST APIs
-
-Tools
-
-- Git
-- GitHub
-- VS Code
-- Vercel
+Tools: Git, GitHub, VS Code, Vercel.
 
 ---
 
@@ -61,25 +46,9 @@ I believe technology is one of the most powerful tools for creating opportunitie
 My long-term vision is to become a software engineer, build useful products, and contribute to the growth of the technology industry in Somalia and beyond.
 
 ---
+
 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/kael-vantes">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/KAEL-VANTES">
-    <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/>
-  </a>
-  <a href="https://kaelvantes.vercel.app/">
-    <img src="https://cdn.simpleicons.org/vercel/white" width="40" alt="Portfolio"/>
-  </a>
-</p>
-
 ---
-
-⭐ Keep learning. Keep building. Keep growing.
-
-KAEL VANTES
 
 <!--
 **KAEL-VANTES/KAEL-VANTES** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
