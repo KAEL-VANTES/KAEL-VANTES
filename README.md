@@ -61,12 +61,19 @@ I believe technology is one of the most powerful tools for creating opportunitie
 My long-term vision is to become a software engineer, build useful products, and contribute to the growth of the technology industry in Somalia and beyond.
 
 ---
+🤝 Connect With Me
 
-🤝 Let's Connect
-
-- LinkedIn: "KAEL VANTES" (https://www.linkedin.com/in/kael-vantes)
-- GitHub: "KAEL VANTES" (https://github.com/kael-vantes)
-- Portfolio: "kaelvantes.vercel.app" (https://kaelvantes.vercel.app/)
+<p align="left">
+  <a href="https://www.linkedin.com/in/kael-vantes">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/KAEL-VANTES">
+    <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/>
+  </a>
+  <a href="https://kaelvantes.vercel.app/">
+    <img src="https://cdn.simpleicons.org/vercel/white" width="40" alt="Portfolio"/>
+  </a>
+</p>
 
 ---
 
