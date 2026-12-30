@@ -29,24 +29,6 @@ Tools: Git, GitHub, VS Code, Vercel.
 
 ---
 
-💡 What I'm Working On
-
-- Improving my full-stack development skills.
-- Building practical web applications.
-- Exploring application development.
-- Learning software engineering fundamentals.
-- Developing projects that solve real-world problems.
-
----
-
-🎯 My Vision
-
-I believe technology is one of the most powerful tools for creating opportunities and solving problems.
-
-My long-term vision is to become a software engineer, build useful products, and contribute to the growth of the technology industry in Somalia and beyond.
-
----
-
 🤝 Connect With Me
 ---
 
